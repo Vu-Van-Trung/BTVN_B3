@@ -1,0 +1,29 @@
+@model B3.Models.Student
+@{
+    ViewData["Title"] = "Kết quả đăng ký";
+}
+
+<div class="result-container mt-5">
+    <div class="card shadow border-0 rounded-lg">
+        <div class="card-header bg-success text-white text-center py-3">
+            <h3 class="mb-0"><i class="bi bi-check-circle-fill me-2"></i>Đăng ký thành công!</h3>
+        </div>
+        <div class="card-body p-4 text-center">
+            <p class="lead mb-4">
+                Cảm ơn bạn <strong class="text-primary">@Model.MSSV</strong> - <strong class="text-primary">@Model.HoTen</strong> đã đăng ký chuyên ngành <strong class="text-danger">@Model.ChuyenNganh</strong>.
+            </p>
+            <hr class="my-4">
+            <div class="alert alert-info">
+                <p class="mb-0 fs-5">
+                    Số lượng sv đã đăng ký ngành giống bạn là : <span class="badge bg-danger rounded-pill fs-5 ms-2">@ViewBag.SameMajorCount</span>
+                </p>
+            </div>
+            
+            <div class="mt-4">
+                <a asp-action="Index" class="btn btn-outline-primary px-4 py-2">
+                    <i class="bi bi-arrow-left me-2"></i>Quay lại trang đăng ký
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
